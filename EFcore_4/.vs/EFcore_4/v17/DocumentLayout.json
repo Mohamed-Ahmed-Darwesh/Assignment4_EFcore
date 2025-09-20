@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\db_contexts\\airlindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\db_contexts\\airlindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\airline_models\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\airline_models\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\airline_models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\airline_models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\airline_models\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\airline_models\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\airline_models\\emp_qualifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\airline_models\\emp_qualifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|c:\\users\\shahbnder\\source\\repos\\efcore_4\\efcore_4\\migrations\\20250920211138_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C4D1A4-6B1C-4F41-84BB-5862DA2D4876}|EFcore_4\\EFcore_4.csproj|solutionrelative:efcore_4\\migrations\\20250920211138_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Aircraft.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Aircraft.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Airline_Models\\Aircraft.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Aircraft.cs",
+              "RelativeToolTip": "EFcore_4\\Airline_Models\\Aircraft.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:23:25.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Airline.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Airline.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Airline_Models\\Airline.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Airline.cs",
+              "RelativeToolTip": "EFcore_4\\Airline_Models\\Airline.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:16:20.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Emp_Qualifications.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Emp_Qualifications.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Airline_Models\\Emp_Qualifications.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Emp_Qualifications.cs",
+              "RelativeToolTip": "EFcore_4\\Airline_Models\\Emp_Qualifications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:12:19.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250920211138_test.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Migrations\\20250920211138_test.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Migrations\\20250920211138_test.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Migrations\\20250920211138_test.cs",
+              "RelativeToolTip": "EFcore_4\\Migrations\\20250920211138_test.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:11:38.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Airline_Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Airline_Models\\Employee.cs",
+              "RelativeToolTip": "EFcore_4\\Airline_Models\\Employee.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDUAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:10:26.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Program.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\Program.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\Program.cs",
+              "RelativeToolTip": "EFcore_4\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T17:26:22.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AirlinDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\DB_Contexts\\AirlinDBContext.cs",
+              "RelativeDocumentMoniker": "EFcore_4\\DB_Contexts\\AirlinDBContext.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EFcore_4\\EFcore_4\\DB_Contexts\\AirlinDBContext.cs",
+              "RelativeToolTip": "EFcore_4\\DB_Contexts\\AirlinDBContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T18:17:50.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
